@@ -39,6 +39,23 @@ How much of the May 2026 duty hike — 6% to 15% — actually reached domestic p
 <tr>
 <td width="34%" valign="top">
 
+**data.gov.in catalog**
+
+`sqlite` `fts5` `civic`
+
+[Code&nbsp;→](https://github.com/OlixIgnacious/data-gov-catalog)
+
+</td>
+<td valign="top">
+
+A searchable index of **269,621 Indian government data files** — the official portal paginates through thousands of pages with no useful filtering and no way to search inside a dataset. Harvested into SQLite with **FTS5 + BM25** ranking over titles, descriptions and column names, which makes *which datasets have a district column?* answerable. The portal's two APIs disagree about what exists: only **2,147** of 12,519 catalogues appear in both.
+
+</td>
+</tr>
+
+<tr>
+<td width="34%" valign="top">
+
 **Keyholdr**
 
 `swift` `macos` `security`
