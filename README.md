@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://ssrn.com/abstract=7089359"><img src="https://img.shields.io/badge/SSRN-Working_Paper-B31B1B?style=for-the-badge&labelColor=1f1f1f" alt="SSRN working paper"></a>
   <a href="https://apps.apple.com/app/id6789253781"><img src="https://img.shields.io/badge/Keyholdr-Mac_App_Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=1f1f1f" alt="Keyholdr on the Mac App Store"></a>
+  <a href="https://sectr.one"><img src="https://img.shields.io/badge/Sectr-sectr.one-4A5568?style=for-the-badge&logo=apple&logoColor=white&labelColor=1f1f1f" alt="Sectr disk analyzer for Mac"></a>
   <img src="https://img.shields.io/badge/Bengaluru-India-2E7D32?style=for-the-badge&labelColor=1f1f1f" alt="Based in Bengaluru, India">
 </p>
 
@@ -66,6 +67,23 @@ A searchable index of **269,621 Indian government data files** — the official 
 <td valign="top">
 
 Native macOS API key vault with a CLI companion. Touch ID, Keychain-backed, zero network access. Reached **top 100 in Developer Tools**.
+
+</td>
+</tr>
+
+<tr>
+<td width="34%" valign="top">
+
+**Sectr**
+
+`swift` `macos` `apfs`
+
+[Website&nbsp;→](https://sectr.one) &nbsp;·&nbsp; [Code&nbsp;→](https://github.com/OlixIgnacious/sectr)
+
+</td>
+<td valign="top">
+
+See what's filling up your Mac, and safely clear it out. A native disk analyzer for Apple Silicon that scans **3.2 million files in about 34 seconds**, draws the disk as a sunburst you can click into, tracks what grew week to week, and finds developer and AI leftovers that are safe to remove. Files that share space are counted once, so sizes match Finder. **Nothing leaves the Mac.**
 
 </td>
 </tr>
@@ -168,6 +186,7 @@ Seven years in software engineering — regulatory reporting platforms, cloud mi
 <p align="center">
   <sub>
     <a href="https://apps.apple.com/app/id6789253781">Keyholdr</a> &nbsp;·&nbsp;
+    <a href="https://sectr.one">Sectr</a> &nbsp;·&nbsp;
     <a href="https://ssrn.com/abstract=7089359">SSRN</a> &nbsp;·&nbsp;
     <a href="https://github.com/OlixIgnacious?tab=repositories">Repositories</a>
   </sub>
